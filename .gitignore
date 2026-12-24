@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CRESST data and plots
+*.root
+CRESSTDS_Tree/
+*.png
