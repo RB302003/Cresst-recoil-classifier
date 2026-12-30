@@ -12,7 +12,7 @@ I use six ROOT files with a `hits` tree (branches `E`, `LY`, `cls`):
 The data files are not included here. The notebook reads them from `~/cresst/CRESSTDS_Tree/`. Change `data_dir` in the first cell if yours are somewhere else.
 
 ## What I did
-
+## Written from the terminal
 - Read the files in two groups with `uproot`
 - Plotted light yield against energy for the different event types
 - Trained a small neural network on energy and light yield, with the training sample balanced in energy so the network has to rely on light yield
